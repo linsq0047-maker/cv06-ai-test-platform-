@@ -1,0 +1,19 @@
+{
+  "type": "function",
+  "name": "delete_reminder",
+  "description": "Delete one pending reminder for the current device",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "voiceReminderId": {
+        "type": "string",
+        "pattern": "^[0-9]+$",
+        "description": "Voice reminder ID returned by query_reminder"
+      }
+    },
+    "required": [
+      "voiceReminderId"
+    ],
+    "additionalProperties": false
+  }
+}

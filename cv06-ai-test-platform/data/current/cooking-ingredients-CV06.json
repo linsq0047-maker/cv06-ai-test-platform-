@@ -1,0 +1,5760 @@
+[
+  {
+    "ingredientName": "Chicken Breast",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 960,
+      "max": 1200
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "poultry",
+      "doneness": "well-done",
+      "temperature": 165
+    }
+  },
+  {
+    "ingredientName": "Chicken Breast",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 1200,
+      "max": 1440
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken Breast Cutlets",
+    "state": "1/2 inch thick",
+    "amount": {
+      "min": 1,
+      "max": 16,
+      "range": {
+        "min": 4,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 540,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken tenders",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken Breast Bites",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 16,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 840,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken Wings (Flat, Drumette)",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 40,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 840,
+      "max": 1320
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken Wings (Flat, Drumette)",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 40,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1080,
+      "max": 1560
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Whole Chicken",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 6.5,
+      "range": {
+        "min": 2,
+        "max": 6.5
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 360
+    },
+    "time": {
+      "min": 2100,
+      "max": 4200
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "poultry",
+      "doneness": "well-done",
+      "temperature": 165
+    }
+  },
+  {
+    "ingredientName": "Spatchcock Chicken",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 6.5,
+      "range": {
+        "min": 2,
+        "max": 6.5
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 380
+    },
+    "time": {
+      "min": 1800,
+      "max": 3300
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "poultry",
+      "doneness": "well-done",
+      "temperature": 165
+    }
+  },
+  {
+    "ingredientName": "Chicken Thigh boneless",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 40,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1080,
+      "max": 1440
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "poultry",
+      "doneness": "well-done",
+      "temperature": 180
+    }
+  },
+  {
+    "ingredientName": "Chicken Thigh boneless",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 40,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1320,
+      "max": 1680
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken Thigh bone in",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1200,
+      "max": 1560
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken Thigh bone in",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1440,
+      "max": 1800
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken Drumsticks",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1080,
+      "max": 1440
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken Drumsticks",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1320,
+      "max": 1680
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chicken Leg Quarter",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 10,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 400,
+      "defaultValue": 360
+    },
+    "time": {
+      "min": 1560,
+      "max": 1800
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "poultry",
+      "doneness": "well-done",
+      "temperature": 180
+    }
+  },
+  {
+    "ingredientName": "Chicken Leg Quarter",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 10,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 400,
+      "defaultValue": 360
+    },
+    "time": {
+      "min": 1920,
+      "max": 2280
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Breaded Chicken Nuggets",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 840,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Steak",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 1,
+      "range": {
+        "min": 1,
+        "max": 1
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 400,
+      "max": 450,
+      "defaultValue": 450
+    },
+    "time": {
+      "min": 540,
+      "max": 540
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "beef",
+      "doneness": "medium",
+      "temperature": 130
+    }
+  },
+  {
+    "ingredientName": "Steak",
+    "state": "fresh",
+    "amount": {
+      "min": 1.5,
+      "max": 1.5,
+      "range": {
+        "min": 1.5,
+        "max": 1.5
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 400,
+      "max": 450,
+      "defaultValue": 450
+    },
+    "time": {
+      "min": 960,
+      "max": 960
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "beef",
+      "doneness": "medium",
+      "temperature": 130
+    }
+  },
+  {
+    "ingredientName": "Steak (Reverse sear/slow roast)",
+    "state": "fresh",
+    "amount": {
+      "min": 1.5,
+      "max": 1.5,
+      "range": {
+        "min": 1.5,
+        "max": 1.5
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 225,
+      "max": 275,
+      "defaultValue": 250
+    },
+    "time": {
+      "min": 2100,
+      "max": 2100
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "beef",
+      "doneness": "medium",
+      "temperature": 130
+    }
+  },
+  {
+    "ingredientName": "Steak (Reverse sear/slow roast)",
+    "state": "fresh",
+    "amount": {
+      "min": 2,
+      "max": 2,
+      "range": {
+        "min": 2,
+        "max": 2
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 225,
+      "max": 275,
+      "defaultValue": 250
+    },
+    "time": {
+      "min": 2700,
+      "max": 2700
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "beef",
+      "doneness": "medium",
+      "temperature": 130
+    }
+  },
+  {
+    "ingredientName": "Steak",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 1,
+      "range": {
+        "min": 1,
+        "max": 1
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 400,
+      "max": 450,
+      "defaultValue": 425
+    },
+    "time": {
+      "min": 1200,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Steak (Reverse sear/slow roast)",
+    "state": "frozen",
+    "amount": {
+      "min": 1.5,
+      "max": 1.5,
+      "range": {
+        "min": 1.5,
+        "max": 1.5
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 225,
+      "max": 275,
+      "defaultValue": 250
+    },
+    "time": {
+      "min": 2700,
+      "max": 2700
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Steak (Reverse sear/slow roast)",
+    "state": "frozen",
+    "amount": {
+      "min": 2,
+      "max": 2,
+      "range": {
+        "min": 2,
+        "max": 2
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 225,
+      "max": 275,
+      "defaultValue": 250
+    },
+    "time": {
+      "min": 3900,
+      "max": 3900
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Steak Bites",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 36,
+      "range": {
+        "min": 12,
+        "max": 36
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Ground Beef (Loose / Crumble)",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Ground Beef Patties (Burger)",
+    "state": "fresh",
+    "amount": {
+      "min": 0.5,
+      "max": 1,
+      "range": {
+        "min": 0.5,
+        "max": 1
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 480,
+      "max": 600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Ground Beef Patties (Burger)",
+    "state": "fresh",
+    "amount": {
+      "min": 1.25,
+      "max": 1.5,
+      "range": {
+        "min": 1.25,
+        "max": 1.5
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Ground Beef Patties (Burger)",
+    "state": "frozen",
+    "amount": {
+      "min": 0.5,
+      "max": 1,
+      "range": {
+        "min": 0.5,
+        "max": 1
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Ground Beef Patties (Burger)",
+    "state": "frozen",
+    "amount": {
+      "min": 1.25,
+      "max": 1.5,
+      "range": {
+        "min": 1.25,
+        "max": 1.5
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 960,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Roast (Chuck / Round)",
+    "state": "fresh",
+    "amount": {
+      "min": 2,
+      "max": 4,
+      "range": {
+        "min": 2,
+        "max": 4
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 340
+    },
+    "time": {
+      "min": 2700,
+      "max": 5400
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "beef",
+      "doneness": "medium",
+      "temperature": 130
+    }
+  },
+  {
+    "ingredientName": "Beef Roast (Chuck / Round)",
+    "state": "fresh",
+    "amount": {
+      "min": 5,
+      "max": 6,
+      "range": {
+        "min": 5,
+        "max": 6
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 300,
+      "max": 350,
+      "defaultValue": 300
+    },
+    "time": {
+      "min": 5400,
+      "max": 7200
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "beef",
+      "doneness": "medium",
+      "temperature": 130
+    }
+  },
+  {
+    "ingredientName": "Beef Tenderloin (Whole)",
+    "state": null,
+    "amount": {
+      "min": 1.5,
+      "max": 4,
+      "range": {
+        "min": 1.5,
+        "max": 4
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 340
+    },
+    "time": {
+      "min": 1500,
+      "max": 3600
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "beef",
+      "doneness": "medium",
+      "temperature": 130
+    }
+  },
+  {
+    "ingredientName": "Beef Meatballs",
+    "state": "small, fresh",
+    "amount": {
+      "min": 1,
+      "max": 30,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 600,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Meatballs",
+    "state": "medium, fresh",
+    "amount": {
+      "min": 1,
+      "max": 30,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Meatballs",
+    "state": "large, fresh",
+    "amount": {
+      "min": 1,
+      "max": 30,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 840,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Meatballs",
+    "state": "small, frozen",
+    "amount": {
+      "min": 1,
+      "max": 30,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 840,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Meatballs",
+    "state": "medium, frozen",
+    "amount": {
+      "min": 1,
+      "max": 30,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 960,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Meatballs",
+    "state": "large, frozen",
+    "amount": {
+      "min": 1,
+      "max": 30,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1080,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Meatloaf",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 2,
+      "range": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 300,
+      "max": 350,
+      "defaultValue": 320
+    },
+    "time": {
+      "min": 1800,
+      "max": 2700
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "manual",
+      "doneness": null,
+      "temperature": 160
+    }
+  },
+  {
+    "ingredientName": "Beef Short Ribs",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 4,
+      "range": {
+        "min": 2,
+        "max": 4
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 275,
+      "max": 325,
+      "defaultValue": 300
+    },
+    "time": {
+      "min": 5400,
+      "max": 7200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Brisket",
+    "state": null,
+    "amount": {
+      "min": 1.5,
+      "max": 3,
+      "range": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 225,
+      "max": 275,
+      "defaultValue": 225
+    },
+    "time": {
+      "min": 10800,
+      "max": 14400
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "manual",
+      "doneness": null,
+      "temperature": 195
+    }
+  },
+  {
+    "ingredientName": "Beef Kabobs",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 12,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Fajita Strips",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 12,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Pork Chops",
+    "state": "boneless, 1-inch thick",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 2,
+        "max": 8
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 840
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "pork",
+      "doneness": "medium",
+      "temperature": 145
+    }
+  },
+  {
+    "ingredientName": "Pork Chops",
+    "state": "boneless, 1.5inch thick",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 2,
+        "max": 8
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 840,
+      "max": 960
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "pork",
+      "doneness": "medium",
+      "temperature": 145
+    }
+  },
+  {
+    "ingredientName": "Pork Tenderloin",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 1.5,
+      "range": {
+        "min": 1,
+        "max": 1.5
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1440,
+      "max": 1800
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "pork",
+      "doneness": "medium",
+      "temperature": 145
+    }
+  },
+  {
+    "ingredientName": "Pork Ribs",
+    "state": "1 rack",
+    "amount": {
+      "min": 1,
+      "max": 3,
+      "range": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 275,
+      "max": 325,
+      "defaultValue": 300
+    },
+    "time": {
+      "min": 6000,
+      "max": 7200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Bacon",
+    "state": "thin",
+    "amount": {
+      "min": 1,
+      "max": 10,
+      "range": {
+        "min": 1,
+        "max": 10
+      },
+      "unit": "slices"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 360,
+      "max": 480
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Bacon",
+    "state": "thick",
+    "amount": {
+      "min": 1,
+      "max": 10,
+      "range": {
+        "min": 1,
+        "max": 10
+      },
+      "unit": "slices"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 600,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Sausages",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 10,
+      "range": {
+        "min": 6,
+        "max": 10
+      },
+      "unit": "links"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Sausages",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 10,
+      "range": {
+        "min": 6,
+        "max": 10
+      },
+      "unit": "links"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 360
+    },
+    "time": {
+      "min": 960,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Hot Dogs",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 10,
+      "range": {
+        "min": 6,
+        "max": 10
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 480,
+      "max": 600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Pork Loin Roast",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 5,
+      "range": {
+        "min": 2,
+        "max": 4
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 2700,
+      "max": 4200
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "pork",
+      "doneness": "medium",
+      "temperature": 145
+    }
+  },
+  {
+    "ingredientName": "Pork Shoulder / Butt",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 5,
+      "range": {
+        "min": 2,
+        "max": 4
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 275,
+      "max": 325,
+      "defaultValue": 300
+    },
+    "time": {
+      "min": 7200,
+      "max": 10800
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "manual",
+      "doneness": null,
+      "temperature": 195
+    }
+  },
+  {
+    "ingredientName": "Baby Back Ribs",
+    "state": "1 rack",
+    "amount": {
+      "min": 1,
+      "max": 3,
+      "range": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 275,
+      "max": 325,
+      "defaultValue": 300
+    },
+    "time": {
+      "min": 5400,
+      "max": 7200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Pork Belly Slices",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 12,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 840,
+      "max": 1320
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Pork Belly Roast",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 4,
+      "range": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 325,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 2700,
+      "max": 4200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Ham Steak",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Spiral Ham / Ham Roast",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 5,
+      "range": {
+        "min": 2,
+        "max": 5
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 275,
+      "max": 325,
+      "defaultValue": 300
+    },
+    "time": {
+      "min": 2700,
+      "max": 4800
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Pork Meatballs",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 12,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Breakfast Sausage Patties",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Turkey Breast",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 5,
+      "range": {
+        "min": 2,
+        "max": 4
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 325,
+      "max": 350,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 3300,
+      "max": 5400
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "poultry",
+      "doneness": "well-done",
+      "temperature": 165
+    }
+  },
+  {
+    "ingredientName": "Turkey Tenderloin",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 2,
+      "range": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 1500,
+      "max": 2400
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "poultry",
+      "doneness": "well-done",
+      "temperature": 165
+    }
+  },
+  {
+    "ingredientName": "Turkey Burgers",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Turkey Meatballs",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 12,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Turkey Drumsticks",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 3,
+      "range": {
+        "min": 1,
+        "max": 3
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 2700,
+      "max": 3600
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "poultry",
+      "doneness": "well-done",
+      "temperature": 180
+    }
+  },
+  {
+    "ingredientName": "Turkey Wings",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 3,
+      "range": {
+        "min": 1,
+        "max": 3
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 2700,
+      "max": 3600
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "poultry",
+      "doneness": "well-done",
+      "temperature": 180
+    }
+  },
+  {
+    "ingredientName": "Lamb Chops",
+    "state": "1 inch thick",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 840
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "lamb",
+      "doneness": "medium",
+      "temperature": 140
+    }
+  },
+  {
+    "ingredientName": "Rack of Lamb",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 3,
+      "range": {
+        "min": 1.5,
+        "max": 3
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1200,
+      "max": 2100
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "lamb",
+      "doneness": "medium",
+      "temperature": 140
+    }
+  },
+  {
+    "ingredientName": "Lamb Leg Roast",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 5,
+      "range": {
+        "min": 2,
+        "max": 4
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 2700,
+      "max": 4800
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "lamb",
+      "doneness": "medium",
+      "temperature": 140
+    }
+  },
+  {
+    "ingredientName": "Lamb Shoulder Chops",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 840,
+      "max": 1320
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "lamb",
+      "doneness": "medium",
+      "temperature": 140
+    }
+  },
+  {
+    "ingredientName": "Lamb Meatballs",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 12,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Broccoli",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 36,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Cauliflower",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 36,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Brussels Sprouts",
+    "state": "halved",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Asparagus",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Green Beans",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 28,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Carrots",
+    "state": "sticks or chunks",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1080,
+      "max": 1500
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Baby Carrots",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1080,
+      "max": 1500
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Zucchini",
+    "state": "slices or half-moons",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Zucchini",
+    "state": "spears",
+    "amount": {
+      "min": 1,
+      "max": 20,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 600,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Yellow Squash",
+    "state": "slices or half-moons",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Bell Peppers",
+    "state": "strips",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Bell Peppers",
+    "state": "large chunks",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Onions",
+    "state": "wedges",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Red Onions",
+    "state": "thick slices or wedges",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Mushrooms",
+    "state": "sliced",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Mushrooms",
+    "state": "halved",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Mushrooms",
+    "state": "whole button or cremini",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Portobello Mushrooms",
+    "state": "caps",
+    "amount": {
+      "min": 1,
+      "max": 6,
+      "range": {
+        "min": 2,
+        "max": 4
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 720,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Cherry or Grape Tomatoes",
+    "state": "whole",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 480,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Roma Tomatoes",
+    "state": "halved",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Eggplant",
+    "state": "cubes",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 840,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Eggplant",
+    "state": "slices, ½-inch thick",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Corn on the Cob",
+    "state": "whole ears",
+    "amount": {
+      "min": 1,
+      "max": 4,
+      "range": {
+        "min": 1,
+        "max": 4
+      },
+      "unit": "ears"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 840,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Corn Ribs",
+    "state": "quartered lengthwise",
+    "amount": {
+      "min": 1,
+      "max": 4,
+      "range": {
+        "min": 1,
+        "max": 4
+      },
+      "unit": "ears"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Baby Potatoes",
+    "state": "halved",
+    "amount": {
+      "min": 1,
+      "max": 40,
+      "range": {
+        "min": 12,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1080,
+      "max": 1560
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Potatoes",
+    "state": "cubes",
+    "amount": {
+      "min": 1,
+      "max": 40,
+      "range": {
+        "min": 12,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 960,
+      "max": 1560
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Potatoes",
+    "state": "wedges",
+    "amount": {
+      "min": 1,
+      "max": 40,
+      "range": {
+        "min": 12,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1200,
+      "max": 1560
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Potatoes",
+    "state": "whole medium",
+    "amount": {
+      "min": 1,
+      "max": 6,
+      "range": {
+        "min": 1,
+        "max": 4
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 1800,
+      "max": 2400
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Potatoes",
+    "state": "whole large",
+    "amount": {
+      "min": 1,
+      "max": 4,
+      "range": {
+        "min": 1,
+        "max": 4
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 2100,
+      "max": 2400
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Potatoes",
+    "state": "slices, 1/8-inch thick",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 960,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Fingerling Potatoes",
+    "state": "halved",
+    "amount": {
+      "min": 1,
+      "max": 36,
+      "range": {
+        "min": 12,
+        "max": 28
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1080,
+      "max": 1560
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Sweet Potatoes",
+    "state": "cubes",
+    "amount": {
+      "min": 1,
+      "max": 40,
+      "range": {
+        "min": 12,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1080,
+      "max": 1560
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Sweet Potatoes",
+    "state": "wedges",
+    "amount": {
+      "min": 1,
+      "max": 40,
+      "range": {
+        "min": 12,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1320,
+      "max": 1800
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Sweet Potatoes",
+    "state": "whole medium",
+    "amount": {
+      "min": 1,
+      "max": 6,
+      "range": {
+        "min": 2,
+        "max": 6
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 2400,
+      "max": 2700
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Butternut Squash",
+    "state": "cubes",
+    "amount": {
+      "min": 1,
+      "max": 36,
+      "range": {
+        "min": 12,
+        "max": 28
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1080,
+      "max": 1560
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Butternut Squash",
+    "state": "halved",
+    "amount": {
+      "min": 1,
+      "max": 2,
+      "range": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "squash"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 2100,
+      "max": 2700
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Acorn Squash",
+    "state": "wedges",
+    "amount": {
+      "min": 1,
+      "max": 2,
+      "range": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "squash"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 1320,
+      "max": 1800
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Acorn Squash",
+    "state": "halves",
+    "amount": {
+      "min": 1,
+      "max": 2,
+      "range": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "squash"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 1800,
+      "max": 2400
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Delicata Squash",
+    "state": "half-moons",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 12,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 840,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Spaghetti Squash",
+    "state": "halved",
+    "amount": {
+      "min": 1,
+      "max": 4,
+      "range": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 1200,
+      "max": 1500
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beets",
+    "state": "cubes",
+    "amount": {
+      "min": 1,
+      "max": 36,
+      "range": {
+        "min": 12,
+        "max": 28
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1440,
+      "max": 2040
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beets",
+    "state": "whole small or medium",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 2400,
+      "max": 3600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Parsnips",
+    "state": "sticks or chunks",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1080,
+      "max": 1560
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Turnips",
+    "state": "cubes or wedges",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1200,
+      "max": 1680
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Radishes",
+    "state": "halved",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Cabbage",
+    "state": "wedges",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 1080,
+      "max": 1500
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Cabbage",
+    "state": "sliced",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Broccolini",
+    "state": "whole stems",
+    "amount": {
+      "min": 1,
+      "max": 20,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Baby Bok Choy",
+    "state": "halved",
+    "amount": {
+      "min": 1,
+      "max": 20,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Kale",
+    "state": "torn leaves, stems removed",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 300,
+      "max": 340,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 360,
+      "max": 600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Swiss Chard",
+    "state": "chopped leaves and stems",
+    "amount": {
+      "min": 1,
+      "max": 12,
+      "range": {
+        "min": 6,
+        "max": 12
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 375,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Sugar Snap Peas",
+    "state": "whole",
+    "amount": {
+      "min": 1,
+      "max": 20,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 420
+    },
+    "time": {
+      "min": 360,
+      "max": 540
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Snow Peas",
+    "state": "whole",
+    "amount": {
+      "min": 1,
+      "max": 20,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 300,
+      "max": 480
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Okra",
+    "state": "whole",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 420
+    },
+    "time": {
+      "min": 840,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Fennel",
+    "state": "wedges",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1800,
+      "max": 2400
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Leeks",
+    "state": "halved lengthwise",
+    "amount": {
+      "min": 1,
+      "max": 20,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 390
+    },
+    "time": {
+      "min": 1200,
+      "max": 1500
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Artichoke Hearts",
+    "state": "canned or jarred, drained",
+    "amount": {
+      "min": 1,
+      "max": 20,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Broccoli",
+    "state": "florets, frozen",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Cauliflower",
+    "state": "florets, frozen",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Brussels Sprouts",
+    "state": "halved preferred, frozen",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 960,
+      "max": 1320
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Green Beans",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Mixed Vegetables",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Chocolate Chip Cookies",
+    "state": "fresh dough",
+    "amount": {
+      "min": 1,
+      "max": 16,
+      "range": {
+        "min": 6,
+        "max": 16
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 315,
+      "max": 340,
+      "defaultValue": 330
+    },
+    "time": {
+      "min": 720,
+      "max": 900
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Sugar Cookies",
+    "state": "fresh dough",
+    "amount": {
+      "min": 1,
+      "max": 16,
+      "range": {
+        "min": 6,
+        "max": 16
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 310,
+      "max": 335,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 600,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Cookie Dough",
+    "state": "frozen dough balls",
+    "amount": {
+      "min": 1,
+      "max": 16,
+      "range": {
+        "min": 6,
+        "max": 16
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 315,
+      "max": 340,
+      "defaultValue": 330
+    },
+    "time": {
+      "min": 840,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Brownies",
+    "state": null,
+    "amount": {
+      "min": 6,
+      "max": 10,
+      "range": {
+        "min": 6,
+        "max": 9
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 350,
+      "defaultValue": 340
+    },
+    "time": {
+      "min": 1320,
+      "max": 1800
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Muffins",
+    "state": "standard size",
+    "amount": {
+      "min": 1,
+      "max": 12,
+      "range": {
+        "min": 6,
+        "max": 12
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 350,
+      "defaultValue": 340
+    },
+    "time": {
+      "min": 840,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Mini Muffins",
+    "state": "mini size",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 12,
+        "max": 24
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 315,
+      "max": 335,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 660,
+      "max": 780
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Cupcakes",
+    "state": "standard size",
+    "amount": {
+      "min": 1,
+      "max": 12,
+      "range": {
+        "min": 6,
+        "max": 12
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 310,
+      "max": 330,
+      "defaultValue": 320
+    },
+    "time": {
+      "min": 780,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Sheet Cake",
+    "state": null,
+    "amount": {
+      "min": 6,
+      "max": 10,
+      "range": {
+        "min": 6,
+        "max": 9
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 310,
+      "max": 330,
+      "defaultValue": 320
+    },
+    "time": {
+      "min": 1440,
+      "max": 1920
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Sweet Cornbread",
+    "state": null,
+    "amount": {
+      "min": 6,
+      "max": 10,
+      "range": {
+        "min": 6,
+        "max": 10
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 360,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 1200,
+      "max": 1500
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Banana Bread",
+    "state": "standard loaf pan",
+    "amount": {
+      "min": 1,
+      "max": 1,
+      "range": {
+        "min": 1,
+        "max": 1
+      },
+      "unit": "loaf"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 310,
+      "max": 335,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 2100,
+      "max": 2100
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Cheesecake",
+    "state": null,
+    "amount": {
+      "min": 8,
+      "max": 10,
+      "range": {
+        "min": 8,
+        "max": 10
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 285,
+      "max": 310,
+      "defaultValue": 300
+    },
+    "time": {
+      "min": 2400,
+      "max": 3000
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Apple Crisp",
+    "state": null,
+    "amount": {
+      "min": 8,
+      "max": 10,
+      "range": {
+        "min": 8,
+        "max": 9
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 1680,
+      "max": 2280
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Biscuits",
+    "state": "refrigerated dough",
+    "amount": {
+      "min": 1,
+      "max": 10,
+      "range": {
+        "min": 6,
+        "max": 10
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 660,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Biscuits",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 10,
+      "range": {
+        "min": 6,
+        "max": 10
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 960,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Crescent Rolls",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 6,
+        "max": 8
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 600,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Dinner Rolls",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 6,
+        "max": 8
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Cinnamon Rolls",
+    "state": "refrigerated dough",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 5,
+        "max": 8
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 320,
+      "max": 350,
+      "defaultValue": 330
+    },
+    "time": {
+      "min": 1020,
+      "max": 1440
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Croissants",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 315,
+      "max": 340,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 720,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Garlic Bread",
+    "state": "fresh or refrigerated",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "slices"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 360,
+      "max": 360
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Garlic Bread",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "slices"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 600,
+      "max": 600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Texas Toast",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "slices"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 480
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Fresh Pizza",
+    "state": "thin crust",
+    "amount": {
+      "min": 6,
+      "max": 12,
+      "range": {
+        "min": 6,
+        "max": 12
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "pizza",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 480,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Flatbread Pizza",
+    "state": "fresh or refrigerated",
+    "amount": {
+      "min": 1,
+      "max": 2,
+      "range": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 420,
+      "max": 600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "French Toast",
+    "state": "single layer",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "slices"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Pancakes",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 12,
+      "range": {
+        "min": 4,
+        "max": 12
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 300,
+      "max": 480
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Waffles",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 360,
+      "max": 600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen French Toast Sticks",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 12,
+        "max": 24
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 480,
+      "max": 780
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Toaster Pastries",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 6,
+      "range": {
+        "min": 2,
+        "max": 6
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 300,
+      "max": 350,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 420,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Breakfast Burritos",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 720,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Quesadilla",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 3,
+      "range": {
+        "min": 1,
+        "max": 3
+      },
+      "unit": "quesadillas"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 480,
+      "max": 480
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Nachos",
+    "state": "single layer",
+    "amount": {
+      "min": 1,
+      "max": 16,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 300,
+      "max": 480
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Mac and Cheese",
+    "state": null,
+    "amount": {
+      "min": 2,
+      "max": 6,
+      "range": {
+        "min": 2,
+        "max": 6
+      },
+      "unit": "servings"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 1500,
+      "max": 2100
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Lasagna",
+    "state": null,
+    "amount": {
+      "min": 2,
+      "max": 6,
+      "range": {
+        "min": 2,
+        "max": 6
+      },
+      "unit": "servings"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 2100,
+      "max": 2700
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Baked Ziti",
+    "state": null,
+    "amount": {
+      "min": 2,
+      "max": 6,
+      "range": {
+        "min": 2,
+        "max": 6
+      },
+      "unit": "servings"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 1500,
+      "max": 2400
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Pot Pie",
+    "state": "individual size",
+    "amount": {
+      "min": 1,
+      "max": 2,
+      "range": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "pieces"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 2100,
+      "max": 3000
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Salmon Fillets",
+    "state": "each fresh",
+    "amount": {
+      "min": 2,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "fish",
+      "doneness": "medium",
+      "temperature": 122
+    }
+  },
+  {
+    "ingredientName": "Salmon Fillets",
+    "state": "each frozen",
+    "amount": {
+      "min": 2,
+      "max": 8,
+      "range": {
+        "min": 4,
+        "max": 8
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 400,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 780,
+      "max": 1020
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Salmon Side",
+    "state": "fresh",
+    "amount": {
+      "min": 1,
+      "max": 2,
+      "range": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "lb"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 840,
+      "max": 1080
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "fish",
+      "doneness": "medium",
+      "temperature": 122
+    }
+  },
+  {
+    "ingredientName": "Cod Fillets",
+    "state": "fresh/thawed",
+    "amount": {
+      "min": 4,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "broil",
+    "temperature": {
+      "min": 400,
+      "max": 450,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Cod Fillets",
+    "state": "frozen",
+    "amount": {
+      "min": 4,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "broil",
+    "temperature": {
+      "min": 400,
+      "max": 450,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 780,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Tilapia Fillets",
+    "state": "fresh/thawed",
+    "amount": {
+      "min": 4,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 360,
+      "max": 600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Halibut Fillets",
+    "state": "fresh/thawed",
+    "amount": {
+      "min": 4,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "fish",
+      "doneness": "medium",
+      "temperature": 122
+    }
+  },
+  {
+    "ingredientName": "Mahi Mahi Fillets",
+    "state": "fresh/thawed",
+    "amount": {
+      "min": 4,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "fish",
+      "doneness": "medium",
+      "temperature": 122
+    }
+  },
+  {
+    "ingredientName": "Tuna Steaks",
+    "state": "1 inch thick",
+    "amount": {
+      "min": 4,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 360,
+      "max": 600
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "fish",
+      "doneness": "medium",
+      "temperature": 122
+    }
+  },
+  {
+    "ingredientName": "Shrimp",
+    "state": "peeled, fresh/thawed",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 300,
+      "max": 540
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Shrimp",
+    "state": "frozen",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "roast",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Scallops",
+    "state": "fresh/thawed",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "broil",
+    "temperature": {
+      "min": 400,
+      "max": 450,
+      "defaultValue": 450
+    },
+    "time": {
+      "min": 300,
+      "max": 480
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Crab Cakes",
+    "state": "fresh/thawed",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Crab Cakes",
+    "state": "frozen",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 720,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Lobster Tails",
+    "state": "6 oz each",
+    "amount": {
+      "min": 1,
+      "max": 6,
+      "range": {
+        "min": 1,
+        "max": 6
+      },
+      "unit": "tails"
+    },
+    "cookingMode": "broil",
+    "temperature": {
+      "min": 400,
+      "max": 450,
+      "defaultValue": 450
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": true,
+    "probeParams": {
+      "mode": "manual",
+      "doneness": null,
+      "temperature": 135
+    }
+  },
+  {
+    "ingredientName": "Frozen French Fries",
+    "state": "thin cut",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 360
+    },
+    "time": {
+      "min": 960,
+      "max": 1440
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen French Fries",
+    "state": "thick cut",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 360
+    },
+    "time": {
+      "min": 1080,
+      "max": 1680
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Sweet Potato Fries",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 390,
+      "defaultValue": 360
+    },
+    "time": {
+      "min": 1140,
+      "max": 1680
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Tater Tots",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 840,
+      "max": 1320
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Hash Brown Patties",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 20
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 600,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Chicken Nuggets",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Chicken Tenders / Strips",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 8,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 840,
+      "max": 1200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Fish Sticks",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 540,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Breaded Fish Fillets",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 375,
+      "max": 425,
+      "defaultValue": 400
+    },
+    "time": {
+      "min": 720,
+      "max": 1080
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Mozzarella Sticks",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 390,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 360,
+      "max": 540
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Pizza Rolls",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 420,
+      "max": 660
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Egg Rolls / Spring Rolls",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 600,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Onion Rings",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 600,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Taquitos",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 600,
+      "max": 900
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Burritos",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 1080,
+      "max": 1680
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Chicken Pot Pie",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 16,
+      "range": {
+        "min": 10,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 1680,
+      "max": 2400
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Lasagna / Entrée Tray",
+    "state": null,
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 10,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "bake",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 1680,
+      "max": 2700
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Pizza",
+    "state": "thin crust",
+    "amount": {
+      "min": 1,
+      "max": 12,
+      "range": {
+        "min": 8,
+        "max": 12
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "pizza",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 365
+    },
+    "time": {
+      "min": 540,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Pizza",
+    "state": "rising crust",
+    "amount": {
+      "min": 1,
+      "max": 12,
+      "range": {
+        "min": 8,
+        "max": 12
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "pizza",
+    "temperature": {
+      "min": 350,
+      "max": 390,
+      "defaultValue": 365
+    },
+    "time": {
+      "min": 660,
+      "max": 1020
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Pizza",
+    "state": "stuffed crust",
+    "amount": {
+      "min": 1,
+      "max": 12,
+      "range": {
+        "min": 8,
+        "max": 12
+      },
+      "unit": "inch"
+    },
+    "cookingMode": "pizza",
+    "temperature": {
+      "min": 350,
+      "max": 390,
+      "defaultValue": 365
+    },
+    "time": {
+      "min": 660,
+      "max": 1020
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Frozen Personal Pizza",
+    "state": null,
+    "amount": null,
+    "cookingMode": "pizza",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 365
+    },
+    "time": {
+      "min": 600,
+      "max": 600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Beef Jerky",
+    "state": "Slices",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 165,
+      "max": 175,
+      "defaultValue": 175
+    },
+    "time": {
+      "min": 14400,
+      "max": 21600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Citrus Slices",
+    "state": "1/4–1/8 inch",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 165,
+      "max": 185,
+      "defaultValue": 185
+    },
+    "time": {
+      "min": 21600,
+      "max": 28800
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Apple Slices",
+    "state": "1/4–1/8 inch",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 155,
+      "max": 185,
+      "defaultValue": 185
+    },
+    "time": {
+      "min": 7200,
+      "max": 14400
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Banana Slices",
+    "state": "1/4–1/8 inch",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 155,
+      "max": 185,
+      "defaultValue": 185
+    },
+    "time": {
+      "min": 28800,
+      "max": 36000
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Strawberry Slices",
+    "state": "1/4 inch",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 145,
+      "max": 165,
+      "defaultValue": 160
+    },
+    "time": {
+      "min": 10800,
+      "max": 18000
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Mango Strips",
+    "state": "1/4 inch",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 145,
+      "max": 165,
+      "defaultValue": 160
+    },
+    "time": {
+      "min": 14400,
+      "max": 21600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Pineapple Slices / Chunks",
+    "state": "1/4–1/2 inch",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 145,
+      "max": 165,
+      "defaultValue": 160
+    },
+    "time": {
+      "min": 18000,
+      "max": 25200
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Cherry Tomatoes",
+    "state": "halved",
+    "amount": {
+      "min": 4,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 145,
+      "max": 165,
+      "defaultValue": 160
+    },
+    "time": {
+      "min": 18000,
+      "max": 28800
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Mushroom Slices",
+    "state": "1/4 inch",
+    "amount": {
+      "min": 4,
+      "max": 16,
+      "range": {
+        "min": 8,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 145,
+      "max": 165,
+      "defaultValue": 160
+    },
+    "time": {
+      "min": 14400,
+      "max": 21600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Herbs",
+    "state": "leaves/stems",
+    "amount": {
+      "min": 1,
+      "max": 4,
+      "range": {
+        "min": 1,
+        "max": 4
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "dehydrate",
+    "temperature": {
+      "min": 105,
+      "max": 135,
+      "defaultValue": 125
+    },
+    "time": {
+      "min": 3600,
+      "max": 10800
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Reheat Pizza Slices",
+    "state": "cooked, refrigerated",
+    "amount": null,
+    "cookingMode": "reheat",
+    "temperature": {
+      "min": 300,
+      "max": 350,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 480,
+      "max": 480
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Reheat Fried Chicken",
+    "state": "cooked, refrigerated",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 4,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "reheat",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 480,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Reheat French Fries",
+    "state": "cooked, refrigerated",
+    "amount": {
+      "min": 1,
+      "max": 16,
+      "range": {
+        "min": 4,
+        "max": 16
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "airfry",
+    "temperature": {
+      "min": 350,
+      "max": 400,
+      "defaultValue": 375
+    },
+    "time": {
+      "min": 300,
+      "max": 540
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Reheat Chicken Wings",
+    "state": "cooked, refrigerated",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 6,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "reheat",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 600,
+      "max": 840
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Reheat Casserole",
+    "state": "cooked, refrigerated",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 8,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "reheat",
+    "temperature": {
+      "min": 300,
+      "max": 350,
+      "defaultValue": 325
+    },
+    "time": {
+      "min": 900,
+      "max": 1680
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Reheat Roasted Vegetables",
+    "state": "cooked, refrigerated",
+    "amount": {
+      "min": 1,
+      "max": 18,
+      "range": {
+        "min": 6,
+        "max": 18
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "reheat",
+    "temperature": {
+      "min": 325,
+      "max": 375,
+      "defaultValue": 350
+    },
+    "time": {
+      "min": 420,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Reheat Dinner Rolls",
+    "state": "baked, refrigerated",
+    "amount": null,
+    "cookingMode": "reheat",
+    "temperature": {
+      "min": 275,
+      "max": 325,
+      "defaultValue": 300
+    },
+    "time": {
+      "min": 600,
+      "max": 600
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Reheat Steak",
+    "state": "cooked, refrigerated",
+    "amount": {
+      "min": 1,
+      "max": 32,
+      "range": {
+        "min": 4,
+        "max": 32
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "reheat",
+    "temperature": {
+      "min": 250,
+      "max": 300,
+      "defaultValue": 275
+    },
+    "time": {
+      "min": 480,
+      "max": 960
+    },
+    "supportProbe": false,
+    "probeParams": null
+  },
+  {
+    "ingredientName": "Reheat Fish Fillets",
+    "state": "cooked, refrigerated",
+    "amount": {
+      "min": 1,
+      "max": 24,
+      "range": {
+        "min": 4,
+        "max": 24
+      },
+      "unit": "oz"
+    },
+    "cookingMode": "reheat",
+    "temperature": {
+      "min": 275,
+      "max": 325,
+      "defaultValue": 300
+    },
+    "time": {
+      "min": 420,
+      "max": 720
+    },
+    "supportProbe": false,
+    "probeParams": null
+  }
+]

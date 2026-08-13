@@ -1,0 +1,11 @@
+{
+  "type": "function",
+  "name": "stop_cooking",
+  "description": "Stop and end the current cooking. The original cooking progress cannot be resumed afterward",
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  }
+}

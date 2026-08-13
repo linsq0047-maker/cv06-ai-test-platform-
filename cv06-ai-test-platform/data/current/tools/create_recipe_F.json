@@ -1,0 +1,390 @@
+{
+  "type": "function",
+  "name": "create_recipe",
+  "description": "Generate and save a complete recipe for the confirmed dish",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "recipeName": {
+        "type": "string",
+        "description": "Name used when saving the recipe",
+        "minLength": 1
+      },
+      "peopleServings": {
+        "type": "integer",
+        "description": "Expected number of people",
+        "minimum": 1
+      },
+      "totalTime": {
+        "type": "integer",
+        "description": "Total time in seconds from the start of preparation to completion",
+        "minimum": 1
+      },
+      "prepTime": {
+        "type": "integer",
+        "description": "Preparation time in seconds before cooking",
+        "minimum": 0
+      },
+      "recipeDifficulty": {
+        "type": "string",
+        "description": "Recipe difficulty",
+        "enum": [
+          "easy",
+          "medium",
+          "hard"
+        ]
+      },
+      "ingredients": {
+        "type": "array",
+        "description": "Ingredients required for the recipe",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "properties": {
+            "ingredientName": {
+              "type": "string",
+              "description": "Ingredient name displayed in the recipe",
+              "minLength": 1
+            },
+            "quantity": {
+              "type": "string",
+              "description": "Quantity value or description, such as 200, half a piece, or as needed; do not include the unit"
+            },
+            "unit": {
+              "type": "string",
+              "description": "Unit of measurement, such as grams, milliliters, or pieces; omit when no unit is needed"
+            },
+            "note": {
+              "type": "string",
+              "description": "Notes, such as preparation method or special requirements"
+            }
+          },
+          "required": [
+            "ingredientName"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "equipment": {
+        "type": "array",
+        "description": "Equipment required for the recipe",
+        "items": {
+          "type": "string",
+          "description": "Name of an individual piece of equipment required for the recipe"
+        }
+      },
+      "steps": {
+        "type": "array",
+        "description": "Cooking steps in execution order",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "properties": {
+            "stepName": {
+              "type": "string",
+              "description": "Short step name, such as preheating the oven or marinating the chicken",
+              "minLength": 1
+            },
+            "stepContent": {
+              "type": "string",
+              "description": "Detailed instructions for this step",
+              "minLength": 1
+            },
+            "ingredients": {
+              "type": "array",
+              "description": "Ingredients used in this step",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ingredientName": {
+                    "type": "string",
+                    "description": "Name of an ingredient used in this step",
+                    "minLength": 1
+                  },
+                  "quantity": {
+                    "type": "string",
+                    "description": "Quantity value or description, such as 200, half a piece, or as needed; do not include the unit"
+                  },
+                  "unit": {
+                    "type": "string",
+                    "description": "Unit of measurement; omit when no unit is needed"
+                  },
+                  "note": {
+                    "type": "string",
+                    "description": "Preparation method or special requirements for this step"
+                  }
+                },
+                "required": [
+                  "ingredientName"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "equipment": {
+              "type": "array",
+              "description": "Equipment used in this step",
+              "items": {
+                "type": "string",
+                "description": "Name of an individual piece of equipment used in this step"
+              }
+            },
+            "cookingParam": {
+              "description": "Cooking parameters for this step when oven operation is required",
+              "anyOf": [
+                {
+                  "type": "object",
+                  "description": "Standard timed cooking parameters",
+                  "properties": {
+                    "mode": {
+                      "type": "string",
+                      "description": "Cooking mode used for this step",
+                      "enum": [
+                        "roast",
+                        "airfry",
+                        "broil",
+                        "bake",
+                        "cookies",
+                        "pizza"
+                      ]
+                    },
+                    "temperature": {
+                      "type": "integer",
+                      "description": "Target cooking temperature in degrees Fahrenheit; must be a multiple of 5",
+                      "multipleOf": 5,
+                      "minimum": 85,
+                      "maximum": 450
+                    },
+                    "time": {
+                      "type": "integer",
+                      "description": "Cooking duration in seconds; must be a multiple of 60",
+                      "multipleOf": 60,
+                      "minimum": 60,
+                      "maximum": 86400
+                    },
+                    "preheat": {
+                      "type": "boolean",
+                      "description": "Whether to preheat before starting this step"
+                    }
+                  },
+                  "required": [
+                    "mode",
+                    "temperature",
+                    "time",
+                    "preheat"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "description": "Probe cooking parameters",
+                  "properties": {
+                    "mode": {
+                      "type": "string",
+                      "description": "Cooking mode used for this step",
+                      "enum": [
+                        "roast",
+                        "airfry",
+                        "broil",
+                        "bake"
+                      ]
+                    },
+                    "temperature": {
+                      "type": "integer",
+                      "description": "Target cooking temperature in degrees Fahrenheit; must be a multiple of 5",
+                      "multipleOf": 5,
+                      "minimum": 85,
+                      "maximum": 450
+                    },
+                    "preheat": {
+                      "type": "boolean",
+                      "description": "Whether to preheat before starting this step"
+                    },
+                    "probeParams": {
+                      "description": "Probe parameters: manual mode requires mode and temperature; preset ingredient modes also require doneness; alertTemperature is optional",
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "description": "Manual probe parameters",
+                          "properties": {
+                            "mode": {
+                              "type": "string",
+                              "description": "manual indicates that the target temperature is set manually",
+                              "enum": [
+                                "manual"
+                              ]
+                            },
+                            "temperature": {
+                              "type": "integer",
+                              "description": "Probe target temperature in degrees Fahrenheit",
+                              "minimum": 32,
+                              "maximum": 212
+                            },
+                            "alertTemperature": {
+                              "type": "integer",
+                              "description": "Trigger a reminder when the probe reaches this temperature, in degrees Fahrenheit",
+                              "minimum": 32,
+                              "maximum": 212
+                            }
+                          },
+                          "required": [
+                            "mode",
+                            "temperature"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "description": "Preset probe parameters",
+                          "properties": {
+                            "mode": {
+                              "type": "string",
+                              "description": "Preset ingredient type",
+                              "enum": [
+                                "beef",
+                                "fish",
+                                "pork",
+                                "lamb",
+                                "poultry"
+                              ]
+                            },
+                            "temperature": {
+                              "type": "integer",
+                              "description": "Probe target temperature in degrees Fahrenheit",
+                              "minimum": 32,
+                              "maximum": 212
+                            },
+                            "alertTemperature": {
+                              "type": "integer",
+                              "description": "Trigger a reminder when the probe reaches this temperature, in degrees Fahrenheit",
+                              "minimum": 32,
+                              "maximum": 212
+                            },
+                            "doneness": {
+                              "type": "string",
+                              "description": "Target doneness",
+                              "enum": [
+                                "rare",
+                                "medium-rare",
+                                "medium",
+                                "medium-well",
+                                "well-done"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "mode",
+                            "temperature",
+                            "doneness"
+                          ],
+                          "additionalProperties": false
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "mode",
+                    "temperature",
+                    "preheat",
+                    "probeParams"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "description": "Toast shade mode parameters",
+                  "properties": {
+                    "mode": {
+                      "type": "string",
+                      "description": "Cooking mode used for this step",
+                      "enum": [
+                        "toast",
+                        "bagel"
+                      ]
+                    },
+                    "shade": {
+                      "type": "integer",
+                      "description": "Toast shade level; 1 is the lightest and 7 is the darkest",
+                      "minimum": 1,
+                      "maximum": 7
+                    },
+                    "slices": {
+                      "type": "integer",
+                      "description": "Number of slices to toast",
+                      "minimum": 1,
+                      "maximum": 6
+                    }
+                  },
+                  "required": [
+                    "mode",
+                    "shade",
+                    "slices"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "description": "Timed temperature-control parameters",
+                  "properties": {
+                    "mode": {
+                      "type": "string",
+                      "description": "Cooking mode used for this step",
+                      "enum": [
+                        "proof",
+                        "reheat",
+                        "dehydrate",
+                        "keep-warm"
+                      ]
+                    },
+                    "temperature": {
+                      "type": "integer",
+                      "description": "Target cooking temperature in degrees Fahrenheit; must be a multiple of 5",
+                      "multipleOf": 5,
+                      "minimum": 85,
+                      "maximum": 450
+                    },
+                    "time": {
+                      "type": "integer",
+                      "description": "Cooking duration in seconds; must be a multiple of 60",
+                      "multipleOf": 60,
+                      "minimum": 60,
+                      "maximum": 86400
+                    }
+                  },
+                  "required": [
+                    "mode",
+                    "temperature",
+                    "time"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "required": [
+            "stepName",
+            "stepContent"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "reminderMsg": {
+        "type": "string",
+        "description": "Overall recipe notes, such as marinating time or operational reminders"
+      },
+      "recipeIntroduce": {
+        "type": "string",
+        "description": "Brief introduction to the dish's characteristics and suitable use cases"
+      }
+    },
+    "required": [
+      "recipeName",
+      "peopleServings",
+      "totalTime",
+      "prepTime",
+      "recipeDifficulty",
+      "ingredients",
+      "steps"
+    ],
+    "additionalProperties": false
+  }
+}

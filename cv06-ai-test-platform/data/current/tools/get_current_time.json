@@ -1,0 +1,11 @@
+{
+  "type": "function",
+  "name": "get_current_time",
+  "description": "Get the date and time in the device's current time zone, returning timestamp in milliseconds and time in yyyy-MM-dd HH:mm:ss format",
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  }
+}

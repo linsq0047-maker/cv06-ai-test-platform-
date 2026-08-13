@@ -1,0 +1,11 @@
+{
+  "type": "function",
+  "name": "pause_cooking",
+  "description": "Pause the current cooking and preserve its progress so it can be resumed later",
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "type": "function",
+  "name": "set_cooking_params",
+  "description": "Set or modify the oven's cooking parameters. Calling this while the device is idle starts cooking; calling it during cooking modifies the current parameters",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "setParams": {
+        "type": "array",
+        "description": "Complete target cooking parameter list. Each item represents one cooking stage. When modifying parameters, do not pass only the fields being changed",
+        "minItems": 1,
+        "maxItems": 3,
+        "items": {
+          "anyOf": [
+            {
+              "type": "object",
+              "description": "Standard timed cooking parameters",
+              "properties": {
+                "cookingMode": {
+                  "type": "string",
+                  "description": "Cooking mode used for this stage",
+                  "enum": [
+                    "roast",
+                    "airfry",
+                    "broil",
+                    "bake",
+                    "cookies",
+                    "pizza"
+                  ]
+                },
+                "setTemperature": {
+                  "type": "integer",
+                  "description": "Target cooking temperature, in Fahrenheit. Must be a multiple of 5; use the nearest valid value if it is not a multiple of 5",
+                  "multipleOf": 5,
+                  "minimum": 85,
+                  "maximum": 450
+                },
+                "setTime": {
+                  "type": "integer",
+                  "description": "Cooking duration for this stage, in seconds. Must be a multiple of 60",
+                  "multipleOf": 60,
+                  "minimum": 60,
+                  "maximum": 86400
+                },
+                "setPreheat": {
+                  "type": "boolean",
+                  "description": "Whether to preheat before this stage begins"
+                }
+              },
+              "required": [
+                "cookingMode",
+                "setTemperature",
+                "setTime",
+                "setPreheat"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "description": "Probe cooking parameters",
+              "properties": {
+                "cookingMode": {
+                  "type": "string",
+                  "description": "Cooking mode used for this stage",
+                  "enum": [
+                    "roast",
+                    "airfry",
+                    "broil",
+                    "bake"
+                  ]
+                },
+                "setTemperature": {
+                  "type": "integer",
+                  "description": "Target cooking temperature, in Fahrenheit. Must be a multiple of 5; use the nearest valid value if it is not a multiple of 5",
+                  "multipleOf": 5,
+                  "minimum": 85,
+                  "maximum": 450
+                },
+                "setPreheat": {
+                  "type": "boolean",
+                  "description": "Whether to preheat before this stage begins"
+                },
+                "setProbeParams": {
+                  "description": "Probe parameters. manual mode requires cookingMode and setTemperature; preset food modes also require setDoneness. setAlertTemperature is optional",
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "description": "Manual probe parameters",
+                      "properties": {
+                        "cookingMode": {
+                          "type": "string",
+                          "description": "manual means setting the target temperature manually",
+                          "enum": [
+                            "manual"
+                          ]
+                        },
+                        "setTemperature": {
+                          "type": "integer",
+                          "description": "Probe target temperature, in Fahrenheit",
+                          "minimum": 32,
+                          "maximum": 212
+                        },
+                        "setAlertTemperature": {
+                          "type": "integer",
+                          "description": "Temperature at which the probe triggers a reminder, in Fahrenheit",
+                          "minimum": 32,
+                          "maximum": 212
+                        }
+                      },
+                      "required": [
+                        "cookingMode",
+                        "setTemperature"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "description": "Preset probe parameters",
+                      "properties": {
+                        "cookingMode": {
+                          "type": "string",
+                          "description": "Preset food type",
+                          "enum": [
+                            "beef",
+                            "fish",
+                            "pork",
+                            "lamb",
+                            "poultry"
+                          ]
+                        },
+                        "setTemperature": {
+                          "type": "integer",
+                          "description": "Probe target temperature, in Fahrenheit",
+                          "minimum": 32,
+                          "maximum": 212
+                        },
+                        "setAlertTemperature": {
+                          "type": "integer",
+                          "description": "Temperature at which the probe triggers a reminder, in Fahrenheit",
+                          "minimum": 32,
+                          "maximum": 212
+                        },
+                        "setDoneness": {
+                          "type": "string",
+                          "description": "Target doneness",
+                          "enum": [
+                            "rare",
+                            "medium-rare",
+                            "medium",
+                            "medium-well",
+                            "well-done"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "cookingMode",
+                        "setTemperature",
+                        "setDoneness"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "cookingMode",
+                "setTemperature",
+                "setPreheat",
+                "setProbeParams"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "description": "Toast/bagel shade-mode parameters",
+              "properties": {
+                "cookingMode": {
+                  "type": "string",
+                  "description": "Cooking mode used for this stage",
+                  "enum": [
+                    "toast",
+                    "bagel"
+                  ]
+                },
+                "setShade": {
+                  "type": "integer",
+                  "description": "Shade level: 1 is the lightest and 7 is the darkest",
+                  "minimum": 1,
+                  "maximum": 7
+                },
+                "setSlices": {
+                  "type": "integer",
+                  "description": "Number of slices",
+                  "minimum": 1,
+                  "maximum": 6
+                }
+              },
+              "required": [
+                "cookingMode",
+                "setShade",
+                "setSlices"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "description": "Timed temperature-control parameters",
+              "properties": {
+                "cookingMode": {
+                  "type": "string",
+                  "description": "Cooking mode used for this stage",
+                  "enum": [
+                    "proof",
+                    "reheat",
+                    "dehydrate",
+                    "keep-warm"
+                  ]
+                },
+                "setTemperature": {
+                  "type": "integer",
+                  "description": "Target cooking temperature, in Fahrenheit. Must be a multiple of 5; use the nearest valid value if it is not a multiple of 5",
+                  "multipleOf": 5,
+                  "minimum": 85,
+                  "maximum": 450
+                },
+                "setTime": {
+                  "type": "integer",
+                  "description": "Cooking duration for this stage, in seconds. Must be a multiple of 60",
+                  "multipleOf": 60,
+                  "minimum": 60,
+                  "maximum": 86400
+                }
+              },
+              "required": [
+                "cookingMode",
+                "setTemperature",
+                "setTime"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      }
+    },
+    "required": [
+      "setParams"
+    ],
+    "additionalProperties": false
+  }
+}

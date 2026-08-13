@@ -1,0 +1,9 @@
+{
+  "apiBase": "https://api.openai.com/v1",
+  "model": "gpt-5.4",
+  "temperatureUnit": "F",
+  "toolChoice": "auto",
+  "parallelToolCalls": false,
+  "maxToolRounds": 8
+}
+

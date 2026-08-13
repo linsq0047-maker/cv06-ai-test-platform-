@@ -1,0 +1,11 @@
+{
+  "type": "function",
+  "name": "delete_all_reminders",
+  "description": "Delete all pending reminders for the current device",
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  }
+}

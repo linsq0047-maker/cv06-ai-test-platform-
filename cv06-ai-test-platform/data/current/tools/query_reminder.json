@@ -1,0 +1,11 @@
+{
+  "type": "function",
+  "name": "query_reminder",
+  "description": "Query pending reminders for the current device, sorted by trigger time in ascending order. Each item includes the reminder ID `voiceReminderId`, reminder title `reminderTitle`, and reminder time `reminderTime`. `reminderTime` uses the format yyyy-MM-dd HH:mm:ss",
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  }
+}

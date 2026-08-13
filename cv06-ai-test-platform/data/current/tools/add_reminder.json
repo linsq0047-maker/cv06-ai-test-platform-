@@ -1,0 +1,32 @@
+{
+  "type": "function",
+  "name": "add_reminder",
+  "description": "Add a cooking reminder for ingredient handling, preparation, flipping, cooking, or baking",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "delaySeconds": {
+        "type": "integer",
+        "description": "Reminder delay in seconds from the current time",
+        "minimum": 30,
+        "maximum": 86400
+      },
+      "reminderTitle": {
+        "type": "string",
+        "description": "Short title displayed in the reminder list",
+        "minLength": 1
+      },
+      "reminderText": {
+        "type": "string",
+        "description": "Content announced to the user when the reminder triggers",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "delaySeconds",
+      "reminderTitle",
+      "reminderText"
+    ],
+    "additionalProperties": false
+  }
+}

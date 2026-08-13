@@ -1,0 +1,11 @@
+{
+  "type": "function",
+  "name": "resume_cooking",
+  "description": "Resume paused cooking. The device does not heat automatically after resuming; the user must press the Start button to continue cooking",
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  }
+}

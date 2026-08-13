@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV06 AI 对话测试平台</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>CV06 AI 对话测试平台</h1>
+      <p>脱离真实烤箱、IOT 与语音链路，专注测试 Prompt、参数表、菜谱生成和 Tool Calling。</p>
+    </div>
+    <div class="header-actions">
+      <span id="status" class="status">未连接</span>
+      <button id="newSession" class="secondary">新建会话</button>
+      <button id="snapshot">保存快照</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel chat-panel">
+      <div class="panel-title">
+        <h2>模拟对话</h2>
+        <label>温标
+          <select id="temperatureUnit"><option value="F">°F</option><option value="C">°C</option></select>
+        </label>
+      </div>
+      <div class="config-grid">
+        <label>模型<input id="model" value="gpt-5.4"></label>
+        <label>API Base<input id="apiBase" value="https://api.openai.com/v1"></label>
+        <label class="wide">API Key<input id="apiKey" type="password" placeholder="仅保存在当前页面内存；也可设置 OPENAI_API_KEY"></label>
+      </div>
+      <div id="messages" class="messages"></div>
+      <div class="composer">
+        <textarea id="userInput" rows="3" placeholder="例如：我有 16 oz 新鲜鸡胸肉，想用探针烤，应该怎么设置？"></textarea>
+        <div class="composer-actions">
+          <label><input id="autoExecute" type="checkbox" checked> 自动执行模拟 Tools</label>
+          <div><button id="compare" class="secondary">基线 / 当前 A/B</button> <button id="send">发送</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel inspector-panel">
+      <div class="panel-title">
+        <h2>运行结果</h2>
+        <button id="exportSession" class="secondary">导出 JSON</button>
+      </div>
+      <div class="tabs">
+        <button class="tab active" data-result-tab="tools">Tool Calls</button>
+        <button class="tab" data-result-tab="raw">模型原始输出</button>
+        <button class="tab" data-result-tab="request">请求详情</button>
+      </div>
+      <pre id="resultView" class="code-view">发送消息后，这里会显示 Tool Calling 名称、参数、模拟结果和完整模型输出。</pre>
+    </section>
+
+    <section class="panel editor-panel">
+      <div class="panel-title">
+        <h2>实验资源</h2>
+        <div>
+          <button id="reloadResource" class="secondary">重新加载</button>
+          <button id="saveResource">保存当前版本</button>
+        </div>
+      </div>
+      <div class="tabs resource-tabs">
+        <button class="tab active" data-resource="prompt">Prompt</button>
+        <button class="tab" data-resource="table">烹饪参数表</button>
+        <button class="tab" data-resource="tools">Tool Schemas</button>
+        <button class="tab" data-resource="mock">模拟设备状态</button>
+      </div>
+      <div class="editor-meta">
+        <span id="resourceHint">当前工作版本 · Prompt F</span>
+        <button id="showBaseline" class="link-button">查看基线</button>
+        <button id="restoreBaseline" class="danger-link">全部恢复基线</button>
+      </div>
+      <textarea id="resourceEditor" class="resource-editor" spellcheck="false"></textarea>
+      <div id="baselineBox" class="baseline-box hidden">
+        <div class="baseline-title">只读基线 <button id="closeBaseline" class="link-button">关闭</button></div>
+        <pre id="baselineView" class="code-view"></pre>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

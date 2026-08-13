@@ -1,0 +1,53 @@
+{
+  "type": "function",
+  "name": "modify_setting",
+  "description": "Modify the oven's speaker volume, system alert sounds, oven light, continuous-conversation wait time, or temperature unit",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "speakerVolume": {
+        "type": "integer",
+        "description": "Voice playback volume",
+        "minimum": 1,
+        "maximum": 100
+      },
+      "volume": {
+        "type": "string",
+        "description": "System sound setting: mute means muted, and normal means enabled",
+        "enum": [
+          "mute",
+          "normal"
+        ]
+      },
+      "lightMode": {
+        "type": "string",
+        "description": "Oven light status: off means off, on means on, and always means always on",
+        "enum": [
+          "off",
+          "on",
+          "always"
+        ]
+      },
+      "conversationIdleSecond": {
+        "type": "integer",
+        "description": "Time to wait for the user to continue speaking after each response, in seconds; 0 disables continuous conversation",
+        "enum": [
+          0,
+          5,
+          10,
+          20
+        ]
+      },
+      "temperatureUnit": {
+        "type": "string",
+        "description": "F means Fahrenheit, and C means Celsius",
+        "enum": [
+          "F",
+          "C"
+        ]
+      }
+    },
+    "minProperties": 1,
+    "additionalProperties": false
+  }
+}

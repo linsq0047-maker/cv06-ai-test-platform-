@@ -1,0 +1,19 @@
+{
+  "type": "function",
+  "name": "search_faq",
+  "description": "Search and return content from the current product's FAQ and manual that is relevant to the user's question",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "question": {
+        "type": "string",
+        "description": "The user's complete question about the current product",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "question"
+    ],
+    "additionalProperties": false
+  }
+}

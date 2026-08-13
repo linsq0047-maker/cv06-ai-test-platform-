@@ -1,0 +1,11 @@
+{
+  "type": "function",
+  "name": "close_session",
+  "description": "End the current conversation",
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  }
+}

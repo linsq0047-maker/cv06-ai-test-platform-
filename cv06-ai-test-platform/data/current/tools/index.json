@@ -1,0 +1,36 @@
+{
+  "C": [
+    "get_device_status_C.json",
+    "set_cooking_params_C.json",
+    "pause_cooking.json",
+    "resume_cooking.json",
+    "stop_cooking.json",
+    "modify_setting.json",
+    "calc_cooking_params.json",
+    "create_recipe_C.json",
+    "get_current_time.json",
+    "add_reminder.json",
+    "query_reminder.json",
+    "delete_reminder.json",
+    "delete_all_reminders.json",
+    "search_faq.json",
+    "close_session.json"
+  ],
+  "F": [
+    "get_device_status_F.json",
+    "set_cooking_params_F.json",
+    "pause_cooking.json",
+    "resume_cooking.json",
+    "stop_cooking.json",
+    "modify_setting.json",
+    "calc_cooking_params.json",
+    "create_recipe_F.json",
+    "get_current_time.json",
+    "add_reminder.json",
+    "query_reminder.json",
+    "delete_reminder.json",
+    "delete_all_reminders.json",
+    "search_faq.json",
+    "close_session.json"
+  ]
+}
