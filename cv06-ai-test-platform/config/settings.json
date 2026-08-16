@@ -1,9 +1,13 @@
 {
   "apiBase": "https://api.openai.com/v1",
-  "model": "gpt-5.4",
+  "model": "gpt-realtime-2.1",
+  "models": [
+    "gpt-realtime-2.1",
+    "gpt-realtime-2"
+  ],
+  "reasoningEffort": "low",
   "temperatureUnit": "F",
   "toolChoice": "auto",
   "parallelToolCalls": false,
   "maxToolRounds": 8
 }
-

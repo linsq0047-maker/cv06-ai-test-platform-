@@ -44,9 +44,11 @@ API Key 不会写入项目文件。页面输入的 Key 只存在于当前页面�
 
 ## 模型调用方式
 
-平台使用 OpenAI Responses API。每次收到 `function_call` 后，本地模拟器执行 Tool 并追加 `function_call_output`，继续请求模型直至得到最终文本或达到最大 Tool 轮次。推理模型返回的 output 项也会原样带回后续请求。
+平台使用 OpenAI Realtime WebSocket API 的纯文本模式，不发送或接收音频。页面可以选择 `gpt-realtime-2.1` 或 `gpt-realtime-2`，默认使用 `gpt-realtime-2.1`。
 
-参考：OpenAI 官方 [Function calling 文档](https://developers.openai.com/api/docs/guides/function-calling/)。
+每次收到 `function_call` 后，本地模拟器执行 Tool，并通过 `function_call_output` 把模拟结果发回同一个 Realtime 会话，继续运行直至得到最终文本或达到最大 Tool 轮次。完整 Realtime 事件、模型输出、Tool 参数与本地执行结果都会保存在运行记录中，但 API Key 不会写入日志。
+
+参考：OpenAI 官方 [Realtime WebSocket 文档](https://developers.openai.com/api/docs/guides/realtime-websocket/) 和 [Realtime conversations 文档](https://developers.openai.com/api/docs/guides/realtime-conversations/)。
 
 ## 运行测试
 

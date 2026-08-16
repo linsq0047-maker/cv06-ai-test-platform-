@@ -82,7 +82,16 @@ function refreshResult() {
 
 async function loadConfig() {
   const data = await request("/api/config");
+  if (Array.isArray(data.settings.models)) {
+    $("model").replaceChildren(...data.settings.models.map(model => {
+      const option = document.createElement("option");
+      option.value = model;
+      option.textContent = model;
+      return option;
+    }));
+  }
   $("model").value = data.settings.model;
+  $("reasoningEffort").value = data.settings.reasoningEffort || "low";
   $("apiBase").value = data.settings.apiBase;
   $("temperatureUnit").value = data.settings.temperatureUnit;
   $("apiKey").placeholder = data.hasEnvironmentApiKey
@@ -137,6 +146,7 @@ async function sendMessage() {
         apiKey: $("apiKey").value,
         apiBase: $("apiBase").value,
         model: $("model").value,
+        reasoningEffort: $("reasoningEffort").value,
         temperatureUnit: $("temperatureUnit").value,
         autoExecuteTools: $("autoExecute").checked,
         input: state.input,
@@ -172,6 +182,7 @@ async function compareMessage() {
       apiKey: $("apiKey").value,
       apiBase: $("apiBase").value,
       model: $("model").value,
+      reasoningEffort: $("reasoningEffort").value,
       temperatureUnit: $("temperatureUnit").value,
       autoExecuteTools: $("autoExecute").checked,
       input: comparisonInput,

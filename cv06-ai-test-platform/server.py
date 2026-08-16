@@ -6,8 +6,6 @@ import os
 import re
 import secrets
 import sys
-import urllib.error
-import urllib.request
 import webbrowser
 from datetime import datetime
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
@@ -16,6 +14,7 @@ from typing import Any
 from urllib.parse import parse_qs, urlparse
 
 from core import MockEnvironment, extract_output_text, read_json, tool_calls, write_json
+from realtime_client import RealtimeConnectionError, build_realtime_url, connect_realtime
 
 
 ROOT = Path(__file__).resolve().parent
@@ -54,25 +53,35 @@ def load_tools(unit: str, baseline: bool = False) -> list[dict[str, Any]]:
     return [read_json(tools_dir / filename) for filename in index[unit.upper()]]
 
 
-def api_request(api_base: str, api_key: str, payload: dict[str, Any]) -> dict[str, Any]:
-    request = urllib.request.Request(
-        api_base.rstrip("/") + "/responses",
-        data=json_bytes(payload),
-        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=180) as response:
-            return json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", errors="replace")
-        try:
-            detail = json.loads(body)
-        except json.JSONDecodeError:
-            detail = body
-        raise RuntimeError(f"OpenAI API HTTP {exc.code}: {detail}") from exc
-    except urllib.error.URLError as exc:
-        raise RuntimeError(f"OpenAI API connection failed: {exc.reason}") from exc
+SUPPORTED_REALTIME_MODELS = {"gpt-realtime-2", "gpt-realtime-2.1"}
+
+
+def normalize_messages(items: list[Any]) -> list[dict[str, str]]:
+    messages: list[dict[str, str]] = []
+    for item in items:
+        if not isinstance(item, dict) or item.get("role") not in {"user", "assistant"}:
+            continue
+        content = item.get("content")
+        if isinstance(content, str):
+            text = content
+        elif isinstance(content, list):
+            parts: list[str] = []
+            for part in content:
+                if isinstance(part, dict) and isinstance(part.get("text"), str):
+                    parts.append(part["text"])
+            text = "\n".join(parts)
+        else:
+            continue
+        if text.strip():
+            messages.append({"role": item["role"], "content": text})
+    return messages
+
+
+def realtime_error_message(event: dict[str, Any]) -> str:
+    error = event.get("error") or {}
+    message = error.get("message") or event.get("message") or "Unknown Realtime API error"
+    code = error.get("code")
+    return f"{message} (code={code})" if code else str(message)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -205,68 +214,145 @@ class Handler(BaseHTTPRequestHandler):
             raise ValueError("Please enter an OpenAI API key or set OPENAI_API_KEY before testing.")
         unit = str(body.get("temperatureUnit") or settings["temperatureUnit"]).upper()
         model = str(body.get("model") or settings["model"])
+        if model not in SUPPORTED_REALTIME_MODELS:
+            supported = ", ".join(sorted(SUPPORTED_REALTIME_MODELS))
+            raise ValueError(f"Unsupported model '{model}'. Choose one of: {supported}.")
         api_base = str(body.get("apiBase") or settings["apiBase"])
         use_baseline = bool(body.get("baseline", False))
         instructions = resource_path("prompt", unit, use_baseline).read_text(encoding="utf-8")
         tools = load_tools(unit, use_baseline)
         table = read_json(resource_path("table", baseline=use_baseline))
-        input_items = body.get("input") or []
-        if not isinstance(input_items, list):
+        raw_input = body.get("input") or []
+        if not isinstance(raw_input, list):
             raise ValueError("input must be an array")
+        messages = normalize_messages(raw_input)
         environment = MockEnvironment.from_payload(body.get("mockState"))
         max_rounds = int(body.get("maxToolRounds") or settings["maxToolRounds"])
-        auto_execute = body.get("autoExecuteTools", True)
+        auto_execute = bool(body.get("autoExecuteTools", True))
+        reasoning_effort = str(body.get("reasoningEffort") or settings.get("reasoningEffort") or "low")
+        tool_choice = body.get("toolChoice", settings["toolChoice"])
+        parallel_tool_calls = bool(body.get("parallelToolCalls", settings["parallelToolCalls"]))
         request_log: list[dict[str, Any]] = []
         call_log: list[dict[str, Any]] = []
-        final_response: dict[str, Any] | None = None
+        all_output: list[dict[str, Any]] = []
+        final_response: dict[str, Any] = {}
 
-        for round_index in range(max_rounds + 1):
-            payload = {
-                "model": model,
-                "instructions": instructions,
-                "input": input_items,
-                "tools": tools,
-                "tool_choice": body.get("toolChoice", settings["toolChoice"]),
-                "parallel_tool_calls": bool(body.get("parallelToolCalls", settings["parallelToolCalls"])),
-            }
-            request_log.append({"round": round_index + 1, "payload": payload})
-            response = api_request(api_base, api_key, payload)
-            final_response = response
-            output = response.get("output", [])
-            input_items.extend(output)
-            calls = tool_calls(output)
-            if not calls or not auto_execute:
-                break
-            for call in calls:
-                try:
-                    arguments = json.loads(call.get("arguments") or "{}")
-                except json.JSONDecodeError:
-                    arguments = {"_raw": call.get("arguments")}
-                result = environment.execute(call.get("name", ""), arguments, table, unit)
-                call_log.append({
-                    "round": round_index + 1,
-                    "callId": call.get("call_id"),
-                    "name": call.get("name"),
-                    "arguments": arguments,
-                    "result": result,
-                })
-                input_items.append({
-                    "type": "function_call_output",
-                    "call_id": call.get("call_id"),
-                    "output": json.dumps(result, ensure_ascii=False),
-                })
-        else:
-            raise RuntimeError("Maximum tool rounds exceeded")
+        def log_and_send(connection: Any, event: dict[str, Any], round_number: int | None = None) -> None:
+            entry: dict[str, Any] = {"direction": "client", "event": event}
+            if round_number is not None:
+                entry["round"] = round_number
+            request_log.append(entry)
+            connection.send_json(event)
+
+        def receive_event(connection: Any) -> dict[str, Any]:
+            event = connection.receive_json()
+            request_log.append({"direction": "server", "event": event})
+            if event.get("type") == "error":
+                raise RealtimeConnectionError(realtime_error_message(event))
+            return event
+
+        def wait_for(connection: Any, event_type: str) -> dict[str, Any]:
+            while True:
+                event = receive_event(connection)
+                if event.get("type") == event_type:
+                    return event
+
+        try:
+            with connect_realtime(api_base, api_key, model) as connection:
+                wait_for(connection, "session.created")
+                session_update = {
+                    "type": "session.update",
+                    "session": {
+                        "type": "realtime",
+                        "model": model,
+                        "output_modalities": ["text"],
+                        "instructions": instructions,
+                        "tools": tools,
+                        "tool_choice": tool_choice,
+                        "parallel_tool_calls": parallel_tool_calls,
+                        "reasoning": {"effort": reasoning_effort},
+                    },
+                }
+                log_and_send(connection, session_update)
+                wait_for(connection, "session.updated")
+
+                for message in messages:
+                    content_type = "input_text" if message["role"] == "user" else "output_text"
+                    log_and_send(connection, {
+                        "type": "conversation.item.create",
+                        "item": {
+                            "type": "message",
+                            "role": message["role"],
+                            "content": [{"type": content_type, "text": message["content"]}],
+                        },
+                    })
+
+                for round_index in range(max_rounds + 1):
+                    round_number = round_index + 1
+                    log_and_send(connection, {
+                        "type": "response.create",
+                        "response": {"output_modalities": ["text"]},
+                    }, round_number)
+                    while True:
+                        event = receive_event(connection)
+                        if event.get("type") != "response.done":
+                            continue
+                        final_response = event.get("response") or {}
+                        status = final_response.get("status")
+                        if status == "failed":
+                            details = final_response.get("status_details") or {}
+                            error = details.get("error") or details
+                            message = error.get("message") if isinstance(error, dict) else str(error)
+                            raise RealtimeConnectionError(message or "Realtime response failed.")
+                        break
+
+                    output = final_response.get("output") or []
+                    all_output.extend(output)
+                    calls = tool_calls(output)
+                    if not calls or not auto_execute:
+                        break
+                    if round_index >= max_rounds:
+                        raise RuntimeError("Maximum tool rounds exceeded")
+                    for call in calls:
+                        try:
+                            arguments = json.loads(call.get("arguments") or "{}")
+                        except json.JSONDecodeError:
+                            arguments = {"_raw": call.get("arguments")}
+                        result = environment.execute(call.get("name", ""), arguments, table, unit)
+                        call_log.append({
+                            "round": round_number,
+                            "callId": call.get("call_id"),
+                            "name": call.get("name"),
+                            "arguments": arguments,
+                            "result": result,
+                        })
+                        log_and_send(connection, {
+                            "type": "conversation.item.create",
+                            "item": {
+                                "type": "function_call_output",
+                                "call_id": call.get("call_id"),
+                                "output": json.dumps(result, ensure_ascii=False),
+                            },
+                        }, round_number)
+        except (OSError, RealtimeConnectionError) as exc:
+            raise RuntimeError(f"OpenAI Realtime API connection failed: {exc}") from exc
+
+        output_text = extract_output_text(final_response.get("output") or [])
+        if output_text:
+            messages.append({"role": "assistant", "content": output_text})
 
         result = {
             "resourceVersion": "baseline" if use_baseline else "current",
-            "responseId": (final_response or {}).get("id"),
-            "outputText": extract_output_text((final_response or {}).get("output", [])),
-            "output": (final_response or {}).get("output", []),
-            "input": input_items,
+            "responseId": final_response.get("id"),
+            "outputText": output_text,
+            "output": all_output,
+            "input": messages,
             "toolCalls": call_log,
-            "usage": (final_response or {}).get("usage"),
-            "model": (final_response or {}).get("model", model),
+            "usage": final_response.get("usage"),
+            "model": final_response.get("model", model),
+            "reasoningEffort": reasoning_effort,
+            "transport": "realtime-websocket",
+            "realtimeUrl": build_realtime_url(api_base, model),
             "mockState": environment.state,
             "requestLog": request_log,
         }
